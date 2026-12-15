@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-15T16:58:17Z",
+  "source": "https://api.binance.com/api/v3/ticker/price",
+  "data": [
+    {
+      "symbol": "BTCUSDT",
+      "price": "45005.90"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": "1386.15"
+    }
+  ]
+}
